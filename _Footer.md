@@ -23,3 +23,5 @@
 •기본 뼈대 -> 교수님 강의 예제
 •https://www.webcomponents.org/
 •google.com
+
+# *App packaging은 install후 기능을 시도 했는데 되지 않았습니다. 문제의 원인을 알아보고 다시 수정하도록 하겠습니다. 죄송합니다.*
